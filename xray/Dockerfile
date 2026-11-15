@@ -1,5 +1,5 @@
 # ── Stage 1: build Xray from source ──────────────────────────────────────
-FROM golang:1.26-alpine AS builder
+FROM golang:1.27-alpine AS builder
 
 # Commit SHA resolved from a release tag by deploy.sh (XRAY_RELEASE or latest).
 # Fetched by SHA so a moved tag cannot change the build. Build via deploy.sh,
