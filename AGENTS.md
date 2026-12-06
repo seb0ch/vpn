@@ -68,10 +68,3 @@ clone`:
   no "Generated with …"). All written artifacts (code, docs, commits) in English.
 - **Release**: ff-merge to `main`, annotated tag `vX.Y.Z`, push, then
   `gh release create`.
-
-## Layout
-
-- `deploy.sh`, `docker-install.sh`, `cleanup.sh`, `rebuild-amneziawg.sh` — host ops.
-- `add-client.sh` / `remove-client.sh` — top-level wrappers over per-service scripts.
-- `amneziawg/`, `xray/`, `dns/` — per-service Dockerfiles, entrypoints, scripts, templates.
-- `lib/common.sh` (helpers), `lib/versions.sh` (release resolution).
